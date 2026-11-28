@@ -8,6 +8,26 @@
 
 ---
 
+## Preview da Interface
+
+## Tela Inicial
+
+<img width="100%" alt="Tela principal do Sistema de Agendamento Hospitalar" src="https://github.com/user-attachments/assets/6eaccf42-09dd-41f7-95ea-ad716a874efd" />
+
+## Tela de Cadastro de Novo Paciente
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/faa17f17-ef6a-4f6e-ab33-872fe65d2627" />
+
+## Tela de Edição de Paciente (Em caso de cadastro com informação equivocada)
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4b6f6635-2138-4e74-b506-b77d67da21e2" />
+
+## Tela de Agendamentos
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/90e3a8c9-e4f1-4d5d-b8e9-126313198ef2" />
+
+---
+
 ## 1. Descrição Detalhada do Problema
 
 ### Contexto
@@ -282,18 +302,18 @@ Desenvolvimento de uma plataforma tecnológica para gestão completa do ciclo de
 - Definição de tecnologias ✓
 
 ### Fase 2 - Desenvolvimento
-- Setup de ambiente
-- Implementação CRUD básico
-- Integração com sistemas externos
-- Interface de usuário
+- Setup de ambiente ✓
+- Implementação CRUD básico ✓
+- Integração com sistemas externos ✓
+- Interface de usuário ✓
 
 ### Fase 3 - Testes e Homologação
-- Testes unitários e integração
+- Testes unitários e integração 
 - Testes de usabilidade
 - Homologação com usuários reais
 
 ### Fase 4 - Implantação
-- Deploy em produção
+- Deploy em produção 
 - Treinamento de usuários
 - Monitoramento e suporte
 
